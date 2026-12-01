@@ -1,0 +1,36 @@
+{
+  "contract": "CDOVPGCRLJPONCMIIQBU4U2IHM5OYMGTU7OZUEPEKTNYUF4AGWQ3GLEX",
+  "trader": "GCFIRY65OQE7DFP5KLNS2PF2LVZMUZYJX4OZIEQ36N2IQANUB5XVYOJR",
+  "tradingKeySeedByte": 2,
+  "key": "8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394",
+  "order": {
+    "account": "GCFIRY65OQE7DFP5KLNS2PF2LVZMUZYJX4OZIEQ36N2IQANUB5XVYOJR",
+    "key": "8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394",
+    "market": 1,
+    "isBuy": true,
+    "price": "1450120000",
+    "size": "2068966",
+    "nonce": "1796100000000000",
+    "expiry": "1796100120",
+    "reduceOnly": false
+  },
+  "orderDigest": "912241fea0c9e0dfb1c3e9d13c1aec933e5cfd6da8cce3eb976e9e459f90465b",
+  "orderSignature": "a97bf3bba7aae7f831b5b4a40ee503fc9fe081397950966c3ca7aae57881c973129ed3c55fce78f4c96dd4086270e52fa3374d99a9541855dc0a40ce08cd3b03",
+  "leverage": {
+    "account": "GCFIRY65OQE7DFP5KLNS2PF2LVZMUZYJX4OZIEQ36N2IQANUB5XVYOJR",
+    "key": "8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394",
+    "market": 1,
+    "leverage": 3,
+    "nonce": "1796100000000001",
+    "expiry": "1796100600"
+  },
+  "leverageDigest": "f596ab337c9b47f18dd53b5da08723e3c10f21465c973e48a134523a2bb513bf",
+  "cancel": {
+    "account": "GCFIRY65OQE7DFP5KLNS2PF2LVZMUZYJX4OZIEQ36N2IQANUB5XVYOJR",
+    "key": "8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394",
+    "target": "all",
+    "market": 0,
+    "expiry": "1796100300"
+  },
+  "cancelDigest": "182e106a9e96bd2fdd0f54517ed623606994f633174ca400f9c2be53db3f07b8"
+}
