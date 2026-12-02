@@ -2,7 +2,7 @@
 
 BlockFinaX is a marketplace for currency risk in African markets, built on Stellar: businesses buy cover against moves in USD/NGN, USD/GHS and other pairs, traders use USDC perpetual futures on those currencies, and partners offer both inside their own products.
 
-This repository holds the parts of BlockFinaX that are meant to be open. **The core platform (pricing, the market-rate service, the perps engine and the back office) is private.** Grant reviewers, auditors and partners can request read access at hello@blockfinax.com.
+This repository holds the parts of BlockFinaX that are meant to be open. We intend to make the rest of the source code public; **for now the core platform (pricing, the market-rate service, the perps engine and the back office) is private.** If you are a reviewer, a bounty participant or a partner, you can ask for read access at hello@blockfinax.com.
 
 - Website: https://blockfinax.com
 - Testnet app: https://testnet.blockfinax.com
